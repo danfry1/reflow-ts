@@ -1447,6 +1447,21 @@ describe('Engine', () => {
       await engine.stop()
     })
 
+    it('cancels a pending local wake when it stops', async () => {
+      const wf = createWorkflow({ name: 'held', input: z.object({}) }).step('later', async () => ({ ok: true }))
+      const engine = createEngine({ storage, workflows: [wf] })
+      await engine.start(NEVER_POLL_AGAIN)
+
+      // Inside the local-wake horizon, so enqueue arms a timer, and far
+      // enough out that the timer cannot fire before stop() clears it.
+      const run = await engine.enqueue('held', {}, { delay: 60_000 })
+      expect(run.status).toBe('sleeping')
+
+      await engine.stop()
+
+      expect((await engine.getRunStatus(run.id))?.run.status).toBe('sleeping')
+    })
+
     it('stops claiming the moment stop() is called', async () => {
       let claims = 0
       let firstClaimEntered: () => void = () => {}
