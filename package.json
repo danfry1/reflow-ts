@@ -107,7 +107,7 @@
     "better-sqlite3": "13.2.0",
     "happy-dom": "21.0.4",
     "pg": "8.23.1",
-    "syncpack": "15.3.3",
+    "syncpack": "15.3.4",
     "tsdown": "0.23.7",
     "typescript": "7.0.2",
     "vitepress": "1.6.4",
