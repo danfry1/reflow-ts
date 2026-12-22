@@ -118,7 +118,8 @@
     "@standard-schema/spec": "^1.1.0"
   },
   "overrides": {
-    "vite": "6.4.5",
+    "vite": "6.4.6",
     "ws": "8.23.0"
-  }
+  },
+  "trustedDependencies": []
 }
