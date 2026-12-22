@@ -120,5 +120,6 @@
   "overrides": {
     "vite": "6.4.5",
     "ws": "8.23.0"
-  }
+  },
+  "trustedDependencies": []
 }
