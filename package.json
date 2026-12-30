@@ -100,7 +100,7 @@
     }
   },
   "devDependencies": {
-    "@arethetypeswrong/cli": "0.18.5",
+    "@arethetypeswrong/cli": "0.18.6",
     "@types/better-sqlite3": "9.6.0",
     "@types/pg": "8.23.1",
     "@vitest/coverage-v8": "5.1.2",
@@ -108,7 +108,7 @@
     "happy-dom": "21.0.4",
     "pg": "8.23.1",
     "syncpack": "15.5.0",
-    "tsdown": "0.23.9",
+    "tsdown": "0.23.10",
     "typescript": "7.0.2",
     "vitepress": "1.6.4",
     "vitest": "5.1.2",
